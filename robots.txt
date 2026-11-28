@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://omapatributario.com.br/sitemap.xml
