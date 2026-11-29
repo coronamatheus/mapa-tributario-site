@@ -81,8 +81,15 @@ h1 em { font-style: normal; color: var(--laranja); }
 .rota p { max-width: 30ch; margin: 0 auto; }
 .nota { max-width: 60ch; margin: 1.2rem auto 0; font-size: .85rem; color: var(--azul2); }
 
+.insta { margin-top: 1.5rem; color: var(--azul2); }
+.insta a { color: var(--laranja-escuro); font-weight: 700; text-underline-offset: 3px; }
+
+.flutuante { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 20; display: grid; place-items: center; width: 3.75rem; height: 3.75rem; border-radius: 50%; background: #1faf54; box-shadow: 0 10px 24px -8px rgba(15,42,69,.55); transition: transform .2s; }
+.flutuante:hover { transform: scale(1.08); }
+.flutuante svg { width: 62%; height: 62%; }
+
 footer { background: var(--azul); color: #fff; text-align: center; font-size: .9rem; }
-footer .miolo { padding-top: 40px; padding-bottom: 40px; }
+footer .miolo { padding-top: 40px; padding-bottom: 104px; }
 
 /* Aparição ao rolar: só quando há JavaScript, para nada ficar escondido sem ele */
 .js .revelar { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); transition-delay: calc(var(--i, 0) * .12s); }
@@ -130,5 +137,6 @@ footer .miolo { padding-top: 40px; padding-bottom: 40px; }
   .js .rota::before { clip-path: none; }
 }
 @media print {
+  .flutuante { display: none; }
   .js .revelar { opacity: 1; transform: none; }
 }
